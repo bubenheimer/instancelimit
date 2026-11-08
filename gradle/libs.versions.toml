@@ -1,6 +1,6 @@
 [versions]
 
-android-plugin = '9.5.0'
+android-plugin = '9.5.1'
 
 android-sdk-compile = '37.2'
 android-sdk-min = '21'
@@ -18,7 +18,7 @@ kotlin = '2.4.21' # "strictly" in case AGP is ahead of us
 
 ksp = '2.3.13'
 
-mockk = '1.14.11'
+mockk = '1.14.12'
 
 
 [libraries]
